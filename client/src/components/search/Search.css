@@ -1,0 +1,80 @@
+.search-modern-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.search-modern-card {
+    width: min(90%, 1000px);
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.14);
+    padding: 24px;
+}
+
+.search-modern-title {
+    margin: 0 0 16px;
+    color: #1f2937;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.search-modern-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.search-modern-field {
+    position: relative;
+}
+
+.search-modern-icon {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+.search-modern-input {
+    width: 100%;
+    height: 42px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 0 12px 0 36px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-modern-input:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.search-modern-btn {
+    height: 42px;
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(90deg, #4f46e5 0%, #7c3aed 100%);
+    transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.search-modern-btn:hover {
+    transform: translateY(-1px);
+    filter: brightness(0.96);
+}
+
+@media (min-width: 768px) {
+    .search-modern-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+    }
+}

@@ -1,0 +1,177 @@
+/* 🔥 HEADER */
+.dashboard-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 14px 24px;
+  gap: 20px;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+/* 🔥 BRAND */
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: 0.2s;
+}
+
+.brand:hover {
+  opacity: 0.85;
+}
+
+/* 🔥 NAV OPTIONS */
+.service-options {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.service-options h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  cursor: pointer;
+  position: relative;
+  transition: 0.2s;
+}
+
+/* underline hover effect */
+.service-options h3::after {
+  content: "";
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: white;
+  transition: width 0.3s ease;
+}
+
+.service-options h3:hover::after {
+  width: 100%;
+}
+
+.service-options h3.active::after {
+  width: 100%;
+}
+
+.service-options h3.active {
+  font-weight: 700;
+}
+
+/* 🔥 USER AREA */
+.user-info {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* 🔥 PROFILE BUTTON */
+.profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  background: rgba(255, 255, 255, 0.15);
+  padding: 6px 10px;
+  border-radius: 999px;
+
+  border: none;
+  color: white;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.profile-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* 🔥 DROPDOWN */
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+
+  min-width: 220px;
+  background: white;
+  color: #222;
+
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+
+  display: flex;
+  flex-direction: column;
+
+  padding: 8px 0;
+
+  opacity: 0;
+  transform: translateY(-10px) scale(0.98);
+  pointer-events: none;
+
+  transition: all 0.2s ease;
+}
+
+/* open state */
+.dropdown-menu.open {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+/* 🔥 MENU ITEMS */
+.dropdown-menu button {
+  padding: 10px 14px;
+  font-size: 14px;
+  border: none;
+  background: none;
+  text-align: left;
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.dropdown-menu button:hover {
+  background: #f5f5f5;
+}
+
+/* logout */
+.logout-btn {
+  border-top: 1px solid #eee;
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* 🔥 MOBILE */
+@media (max-width: 768px) {
+  .service-options {
+    display: none;
+  }
+
+  .dashboard-header {
+    padding: 12px 16px;
+  }
+
+  .brand {
+    font-size: 18px;
+  }
+}

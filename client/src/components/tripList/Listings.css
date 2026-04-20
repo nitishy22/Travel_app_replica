@@ -1,0 +1,187 @@
+.listings-modern-wrap {
+  padding: 24px;
+}
+
+.listings-modern-empty {
+  text-align: center;
+  color: #6b7280;
+  font-size: 16px;
+  margin: 36px 0;
+}
+
+.listings-modern-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.listings-modern-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(17, 24, 39, 0.09);
+  padding: 18px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.listings-modern-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(17, 24, 39, 0.14);
+}
+
+.listings-modern-route {
+  margin: 0;
+  color: #111827;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.listings-modern-meta {
+  margin: 6px 0 10px;
+  color: #6b7280;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.listings-modern-text {
+  margin: 4px 0;
+  color: #374151;
+  font-size: 14px;
+}
+
+.listings-modern-price {
+  margin: 10px 0 0;
+  color: #4f46e5;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.listings-modern-btn-primary,
+.listings-modern-btn-secondary {
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  padding: 0 14px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.listings-modern-btn-primary {
+  width: 100%;
+  background: linear-gradient(90deg, #4f46e5 0%, #7c3aed 100%);
+  color: #ffffff;
+  margin-top: 14px;
+}
+
+.listings-modern-btn-primary:hover {
+  filter: brightness(0.95);
+}
+
+.listings-modern-btn-secondary {
+  width: 100%;
+  margin-top: 10px;
+  background: #e5e7eb;
+  color: #1f2937;
+}
+
+.listings-modern-btn-secondary:hover {
+  background: #d1d5db;
+}
+
+.listings-modern-step-card {
+  width: min(100%, 460px);
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(17, 24, 39, 0.09);
+  padding: 22px;
+}
+
+.listings-modern-step-wide {
+  width: min(100%, 700px);
+}
+
+.listings-modern-step-title {
+  margin: 0 0 10px;
+  color: #111827;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.listings-modern-input {
+  width: 100%;
+  height: 42px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 0 12px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.listings-modern-input:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.2);
+}
+
+.listings-modern-total {
+  margin: 12px 0 0;
+  color: #111827;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.listings-modern-passenger-row {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.listings-modern-actions {
+  margin-top: 14px;
+}
+
+.listings-modern-actions-top {
+  margin-top: 16px;
+}
+
+.listings-modern-actions-split {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.listings-modern-actions-split .listings-modern-btn-secondary {
+  margin-top: 0;
+}
+
+.listings-modern-success-card {
+  text-align: center;
+}
+
+.listings-modern-success-title {
+  margin: 0;
+  color: #16a34a;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+@media (min-width: 768px) {
+  .listings-modern-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .listings-modern-passenger-row {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1200px) {
+  .listings-modern-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

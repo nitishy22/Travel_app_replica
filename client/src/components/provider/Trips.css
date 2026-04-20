@@ -1,0 +1,123 @@
+.provider-trips-wrap {
+    padding: 24px;
+}
+
+.provider-trips-title {
+    margin: 0 0 22px;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.provider-trips-empty {
+    margin-top: 34px;
+    text-align: center;
+    color: #6b7280;
+    font-size: 16px;
+}
+
+.provider-trips-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.provider-trip-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(17, 24, 39, 0.08);
+    padding: 18px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.provider-trip-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(17, 24, 39, 0.15);
+}
+
+.provider-trip-route {
+    margin-bottom: 8px;
+    color: #1f2937;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.provider-trip-mode {
+    margin-bottom: 10px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.provider-trip-mode span {
+    text-transform: capitalize;
+}
+
+.provider-trip-time,
+.provider-trip-seats {
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.provider-trip-seats {
+    margin-top: 4px;
+}
+
+.provider-trip-price {
+    margin-top: 12px;
+    color: #4f46e5;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.provider-trip-actions {
+    margin-top: 14px;
+    display: flex;
+    gap: 10px;
+}
+
+.provider-trip-btn {
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: filter 0.2s ease;
+}
+
+.provider-trip-btn:hover {
+    filter: brightness(0.94);
+}
+
+.provider-trip-btn-edit,
+.provider-trip-btn-delete {
+    flex: 1;
+    padding: 8px 12px;
+}
+
+.provider-trip-btn-edit {
+    background: #2563eb;
+}
+
+.provider-trip-btn-delete {
+    background: #dc2626;
+}
+
+.provider-trip-btn-details {
+    width: 100%;
+    margin-top: 10px;
+    padding: 9px 12px;
+    background: #4f46e5;
+}
+
+@media (min-width: 768px) {
+    .provider-trips-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (min-width: 1200px) {
+    .provider-trips-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}

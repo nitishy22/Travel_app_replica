@@ -1,0 +1,403 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.out-cont {
+    height: 100vh;
+    width: 100vw;
+    background-color: blueviolet;
+}
+
+.main-login {
+    width: 25%;
+    height: auto;
+    border: 2px solid rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 5px;
+    /* box-shadow: 5px 5px 40px rgb(174, 81, 255); */
+
+}
+
+.heading-login {
+    color: white;
+}
+
+.inside-box-2 {
+    width: 90%;
+    padding: 5px;
+}
+
+.input-field-login {
+    position: relative;
+    margin: 15px 0px;
+    color: white;
+}
+
+.input-field-login input {
+    width: 92%;
+    outline: none;
+    padding: 11px;
+    font-size: 17px;
+    background-color: transparent;
+    border: none;
+    border: 2px solid white;
+    border-radius: 5px;
+    color: white;
+}
+
+.input-field-login label {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    transition: all 300ms;
+    background: blueviolet;
+    cursor: text;
+
+}
+
+.input-field-login input:focus~label,
+.input-field-login input:valid~label {
+    top: 0px;
+    left: 14px;
+    font-size: 14px;
+}
+
+.inside-box {
+    width: 90%;
+}
+
+.inside-box h1 {
+    text-align: center;
+    margin: 8px;
+}
+
+.main-login a {
+    color: aqua;
+    font-size: 13px;
+}
+
+#login-btn {
+    border: none;
+    width: 100%;
+    padding: 8px 11px;
+    font-size: 20px;
+    cursor: pointer;
+    background-color: rgb(173, 101, 255);
+    color: white;
+}
+
+#login-btn:hover {
+    background-color: rgb(118, 9, 202);
+}
+
+.forgot {
+    width: 90%;
+    display: flex; 
+    justify-content: flex-end;
+    padding: 5px;
+}
+
+.inside-box p {
+    font-size: 15px;
+    color: rgb(233, 233, 233);
+}
+
+.inside-box span {
+    width: 100%;
+
+    font-size: 15px;
+    color: rgb(20, 4, 39);
+    text-align: center;
+}
+
+.login-icons {
+    display: flex;
+}
+
+.inside-box-4 {
+    border-top: 1px solid rgb(205, 204, 204);
+    padding-top: 9px;
+    color: rgb(241, 240, 240);
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.eye {
+    height: 35px;
+    width: 35px;
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.sendOtp {
+    color: #000000;
+    margin-right: -4px;
+    padding: 8px;
+    border-radius: 5px;
+    background-color: rgb(172, 127, 255);
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.circle {
+    height: 40px;
+    width: 40px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    margin: 2px 10px;
+    cursor: pointer;
+}
+
+.circle-2 {
+    color: red;
+    background-color: rgb(234, 234, 234);
+    transition: cubic-bezier(0.175, 0.885, 0.32, 1.275) 500ms;
+}
+
+.circle-2:hover {
+    color: white;
+    background: linear-gradient(to top, rgb(255, 0, 242), red, rgb(254, 151, 168));
+}
+
+.circle-1 {
+    color: rgb(0, 0, 255);
+    background-color: rgb(235, 235, 235);
+    transition: cubic-bezier(0.175, 0.885, 0.32, 1.275) 500ms;
+}
+
+.circle-1:hover {
+    color: white;
+    background: linear-gradient(to top, rgb(0, 13, 255), rgb(126, 115, 255), rgb(29, 1, 142));
+}
+
+.circle-3 {
+    color: rgb(0, 0, 0);
+    background-color: rgb(237, 237, 237);
+    transition: cubic-bezier(0.175, 0.885, 0.32, 1.275) 500ms;
+}
+
+.circle-3:hover {
+    color: white;
+    background: black;
+}
+.field-3{
+    color: white;
+}
+#role{
+    margin-left: 20px;
+    padding: 5px 10px;
+    outline: none;
+    border-radius: 5px;
+    border-color: 2px white solid;
+}
+#afterSignup{
+    display: none;
+
+}
+
+.login-modern-wrap {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg, #4250db 0%, #6836c7 45%, #2477cb 100%);
+}
+
+.login-modern-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.12;
+    color: #ffffff;
+    font-size: 54px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 56px;
+    pointer-events: none;
+}
+
+.login-modern-glow {
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    border-radius: 50%;
+    background-color: #8d4de2;
+    filter: blur(72px);
+    opacity: 0.35;
+    pointer-events: none;
+}
+
+.login-modern-card {
+    position: relative;
+    width: min(360px, 92vw);
+    padding: 28px;
+    color: #ffffff;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: rgba(255, 255, 255, 0.2);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
+    backdrop-filter: blur(14px);
+    z-index: 1;
+}
+
+.login-modern-title {
+    margin: 0;
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.login-modern-subtitle {
+    margin: 8px 0 22px;
+    text-align: center;
+    font-size: 14px;
+    color: #eef0ff;
+}
+
+.login-modern-field {
+    position: relative;
+    margin-bottom: 14px;
+}
+
+.login-modern-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 15px;
+}
+
+.login-modern-input {
+    width: 100%;
+    height: 42px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    padding: 0 12px 0 40px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.login-modern-input::placeholder {
+    color: #d8ddff;
+}
+
+.login-modern-input:focus {
+    border-color: #c9b0ff;
+    background: rgba(255, 255, 255, 0.28);
+}
+
+.login-modern-input-password {
+    padding-right: 42px;
+}
+
+.login-modern-eye {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.login-modern-select {
+    padding-left: 12px;
+    appearance: none;
+}
+
+.login-modern-select option {
+    color: #000000;
+}
+
+.login-modern-forgot {
+    text-align: right;
+    margin-bottom: 12px;
+}
+
+.login-modern-link {
+    color: #cbe3ff;
+    font-size: 13px;
+}
+
+.login-modern-link:hover {
+    text-decoration: underline;
+}
+
+.login-modern-btn {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    height: 42px;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(90deg, #3746cc 0%, #6b30cb 52%, #d738a8 100%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.login-modern-btn:hover {
+    transform: translateY(-1px) scale(1.01);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.25);
+}
+
+.login-modern-signup {
+    margin: 14px 0 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+.login-modern-signup-link {
+    margin-left: 6px;
+}
+
+.signup-otp-label {
+    margin: 0 0 10px;
+    font-size: 13px;
+    color: #eef0ff;
+}
+
+.signup-extra-field {
+    margin-top: 12px;
+}
+
+.signup-submit-btn {
+    margin-top: 16px;
+}

@@ -1,0 +1,210 @@
+.trip-customer-page {
+  padding: 24px;
+}
+
+.trip-customer-loading,
+.trip-customer-error {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.trip-customer-error {
+  color: #dc2626;
+}
+
+.trip-customer-back {
+  border: none;
+  background: transparent;
+  color: #4f46e5;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 14px;
+}
+
+.trip-customer-back:hover {
+  text-decoration: underline;
+}
+
+.trip-customer-summary-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  padding: 22px;
+  margin-bottom: 20px;
+}
+
+.trip-customer-title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 700;
+  color: #111827;
+}
+
+.trip-customer-mode {
+  margin: 6px 0 0;
+  color: #6b7280;
+  text-transform: capitalize;
+}
+
+.trip-customer-date {
+  margin: 10px 0 0;
+  color: #374151;
+}
+
+.trip-customer-stats {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.trip-customer-stat {
+  border-radius: 12px;
+  text-align: center;
+  padding: 14px;
+}
+
+.trip-customer-stat p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.trip-customer-stat h4 {
+  margin: 6px 0 0;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.trip-customer-stat-indigo {
+  background: #eef2ff;
+}
+
+.trip-customer-stat-indigo h4 {
+  color: #4f46e5;
+}
+
+.trip-customer-stat-green {
+  background: #ecfdf5;
+}
+
+.trip-customer-stat-green h4 {
+  color: #16a34a;
+}
+
+.trip-customer-stat-amber {
+  background: #fffbeb;
+}
+
+.trip-customer-stat-amber h4 {
+  color: #ca8a04;
+}
+
+.trip-customer-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.trip-customer-input {
+  height: 42px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 0 12px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.trip-customer-input:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 2px rgba(129, 140, 248, 0.18);
+}
+
+.trip-customer-search {
+  flex: 1;
+}
+
+.trip-customer-filter {
+  width: 170px;
+}
+
+.trip-customer-table-wrap {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  overflow: auto;
+}
+
+.trip-customer-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 900px;
+  font-size: 14px;
+}
+
+.trip-customer-table thead {
+  background: #f3f4f6;
+}
+
+.trip-customer-table th,
+.trip-customer-table td {
+  padding: 12px;
+  text-align: left;
+  border-top: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+.trip-customer-table thead th {
+  border-top: none;
+}
+
+.trip-customer-col-name,
+.trip-customer-name {
+  font-weight: 600;
+}
+
+.trip-customer-price {
+  font-weight: 700;
+}
+
+.trip-customer-status {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.trip-customer-status-active {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.trip-customer-status-cancelled {
+  color: #b91c1c;
+  background: #fee2e2;
+}
+
+.trip-customer-empty {
+  text-align: center;
+  color: #6b7280;
+  padding: 16px;
+}
+
+@media (min-width: 768px) {
+  .trip-customer-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .trip-customer-controls {
+    flex-direction: row;
+    align-items: center;
+  }
+}

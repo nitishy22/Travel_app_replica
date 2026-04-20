@@ -1,0 +1,80 @@
+.user-dashboard-modern-wrap {
+  padding: 24px;
+}
+
+.user-dashboard-date-row {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  margin-bottom: 18px;
+  padding-bottom: 4px;
+}
+
+.user-dashboard-date-btn {
+  border: none;
+  border-radius: 10px;
+  height: 34px;
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+  color: #111827;
+  background: #e5e7eb;
+  cursor: pointer;
+}
+
+.user-dashboard-date-btn-active {
+  color: #ffffff;
+  background: #4f46e5;
+}
+
+.user-dashboard-filter-card {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.user-dashboard-input {
+  min-width: 150px;
+  flex: 1;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  padding: 0 12px;
+  font-size: 14px;
+  color: #111827;
+  outline: none;
+  background: #ffffff;
+}
+
+.user-dashboard-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+}
+
+.user-dashboard-state {
+  text-align: center;
+  color: #6b7280;
+  margin-top: 20px;
+}
+
+.user-dashboard-state-error {
+  color: #dc2626;
+}
+
+@media (max-width: 640px) {
+  .user-dashboard-modern-wrap {
+    padding: 16px;
+  }
+
+  .user-dashboard-input {
+    min-width: 100%;
+  }
+}
